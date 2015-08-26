@@ -11,6 +11,7 @@ A thief of Hillfolk named Danrnon just arrived to the wall of a castle, since he
 In case at least one die shows a 1 the player has to reroll a D10, if it falls on the 1 he had a hard failure, this means not only he had no success in the task he intended to perform but also he broke something or fell down or whatever comes through the masters mind.
 ## Talents
 There are different kind of talents a hero can have. 
+ 
     * The first kind of talent is a test modifier. This means the talent is added to the luck of a specific task, for example, a thief could have the talent creep, so whenever he wants to creep up to some one, which might be a good idea when he wants to steal some thing from this person, he first computes his skill throws the dice and then he adds the level of his creep talent to the luck.
     * The second kind is a bit weaker, those are also for specific tests but instead of the luck they are added to the skill.
     * The third kind allows some actions which otherwise are not possible to perform. An example would be lock picking. Not any hero can give a try to open a locked door. The talent has then no effect on the test.
