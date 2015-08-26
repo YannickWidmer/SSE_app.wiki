@@ -8,6 +8,11 @@ If the luck is more than the difficulty the test was successful.
 ###### Example
 A thief of Hillfolk named Danrnon just arrived to the wall of a castle, since he didn't intend to announce his arrival he chooses to climb over the Wall to enter the castle. The master tells him that this will be a test of his strength and agility against a 10 since the wall is quite big. The player whos avatar is Danron looks on his sheet to see that his agility is a 10 and his strength an 8, this means that his skill for this task is 18. He decides to take two D10 and hence has an overlap of 2. He throws the dice one shows a 5 and the other a 9. So Danron has a luck of 14 - 2 = 12  against the difficulty 10. As a consequence Danron climbs up the wall and has a wonderful view over the castle.
 ##### Hard failure
-In case at least one die shows a 1 then the player has to throw a D10, if it falls on the 1 he had a hard failure, this means not only he had no sucess in the task he intended to perform but also he broke something or fell down or whatever comes through the masters mind.
-## Fight
+In case at least one die shows a 1 the player has to reroll a D10, if it falls on the 1 he had a hard failure, this means not only he had no success in the task he intended to perform but also he broke something or fell down or whatever comes through the masters mind.
 ## Talents
+There are different kind of talents a hero can have. 
+1. The first kind of talent is a test modifier. This means the talent is added to the luck of a specific task, for example, a thief could have the talent creep, so whenever he wants to creep up to some one, which might be a good idea when he wants to steal some thing from this person, he first executes the test as explained above and then he adds the level of his creep talent to the luck.
+2. The second kind is a bit weaker, those are also for specific tests but instead of the luck they are added to the skill.
+3. The third kind allows some actions which otherwise are not possible to perform. An example would be lock picking. Not any hero can give a try to open a locked door. The talent has then no effect on the test.
+4. The last kind is just everything else, such a talent is described accordingly.
+## Fight
