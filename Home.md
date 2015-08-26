@@ -2,7 +2,7 @@
 ##Content of this wiki
 1. [Introduction](https://github.com/YannickWidmer/SSE/wiki/Introduction)
     - An introduction to the hole thing
-2. [Rules][https://github.com/YannickWidmer/SSE/wiki/Rules]
+2. [Rules](https://github.com/YannickWidmer/SSE/wiki/Rules)
     - The rules of the SSE table top role-playing game
     - How to use the app (What it does now)
     - What the app shall do in future
