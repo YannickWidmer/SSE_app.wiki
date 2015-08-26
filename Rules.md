@@ -24,3 +24,6 @@ dice and then he adds the level of his creep talent to the luck.
 
 4. The last kind is just everything else, such a talent is described accordingly.
 ## Fight
+
+
+## Optional Rules
