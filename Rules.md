@@ -2,7 +2,7 @@
 As in most Role Play Games(RPG) all kind of conflicts are resolved by dice rolls. There are different reason for a roll. The two main ones beeing test rolls and damage rolls. Additionally all kind of randomness can be represented by dice rolls. For example the content of a room, the color of a horse...
 The further won't be explained in further details (mainly because there is nothing to say).
 ## Test rolls
-Whenever a player intends t
+Whenever a player innates an action which is not completely trivial the master should ask for a test roll. According to the test and the avatars attributes the player choses among the possible dice combinations and rolls them. He then adds up all the sh
 ## Stats
 A hero has a set of attributes, for those he has a number describing how good this attribute is. Typically the hole party has the same set of attributes but it might differ. Examples of attributes are speed, strength, intelligence,... the set might be adapted to the universe, for example in a steampunk world the attribute technology affinity could be part of this set which in a fantasy world is less suitable. The attributes decide what a hero can do. A hero without Magic as an attribute can not perform magic.
 ## Test
