@@ -15,8 +15,14 @@ If the luck is more than the difficulty the test was successful.
 A thief of Hillfolk named Danrnon just arrived to the wall of a castle, since he didn't intend to announce his arrival he chooses to climb over the Wall to enter the castle. The master tells him that this will be a test of his strength and agility against a 10 since the wall is quite big. The player whos avatar is Danron looks on his sheet to see that his agility is a 10 and his strength an 8, this means that his skill for this task is 18. He decides to take two D10 and hence has an overlap of 2. He throws the dice one shows a 5 and the other a 9. So Danron has a luck of 14 - 2 = 12  against the difficulty 10. As a consequence Danron climbs up the wall and has a wonderful view over the castle.
 ##### Hard failure
 In case of a testroll where at least one die shows a 1, the player has to reroll a D10, if it falls on the 1 he had a hard failure. In the case of a hard failure independent of the luck the test is failed furthermore there should be some nefast consequences. How drastic or funny these consequences are is up to the master. Danrnon tries to jump down the wall, his luck is 11 but that is not enough for he rolled a 1 and rerolls a one on a D10. The master decides that he broke his leg and awayts to see how this hero, suposed to save a princess in another city but who prefered to come here to steal from the king, will deal with a broken leg in the middle age.
+
+### Long Tests
+In case an action is more complicated or just takes more time a single test might not suffice to model it approprietly, for this reason the long tests are introduced. A long test is a sequence of tests. The master sets three numbers the chances, the difficulty and the counter. He then amdecides how he wants to present this to the players, personally i think to say this three is quite high
+
 ## Talents
-There are different kinds of talents a hero can have. But before we introduce talents we need the notion of a generic action. A hero climbing up a wall is performing an instance of the generic action climbing. Such a group of actions is called generic action or just action. Such actions should, up to very good reasons, allways be tested with the same attributes. To describe how avatars with the same attribute scores still might be better at performing some actions than others, the talents are introduced of which exist several kinds
+There are different kinds of talents a hero can have. But before we introduce talents we need the notion of a generic action. A hero climbing up a wall is performing an instance of the generic action climbing. Such a group of actions is called generic action or just action. Such actions should, up to very good reasons, allways be tested with the same attributes. To describe how avatars with the same attribute scores still might be better at performing some actions than others, the talents are introduced
+
+
  
 1. The first kind of talent, the most common, is a luck modifier.
 Those are talents which add a number for a specific action. As an example, 
