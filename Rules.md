@@ -1,4 +1,6 @@
 #Rules
+[back to main](https://github.com/YannickWidmer/SSE/wiki)
+
 As in most Role Play Games(RPG) all kind of conflicts are resolved by dice rolls. There are different reason for a roll. The two main ones beeing test rolls and damage rolls. Additionally all kind of randomness can be represented by dice rolls. For example the content of a room, the color of a horse...
 The further won't be explained in further details (mainly because there is nothing to say).
 ## Test rolls
@@ -8,6 +10,8 @@ There is also the possibility for players to interact and hence to oppose their 
 ### Stats
 A hero has a set of attributes, for those he has a number describing how good this attribute is. Typically the hole party has the same set of attributes but it might differ. Examples of attributes are speed, strength, intelligence,... the set might be adapted to the universe, for example in a steampunk world the attribute technology affinity could be part of this set which in a fantasy world is less suitable. The attributes decide what a hero can do. A hero without Magic as an attribute can not perform magic.
 ### Test
+[back to main](https://github.com/YannickWidmer/SSE/wiki)
+
 For a test there are specific attributes, usually two but might also be just one, and a number which represents the difficulty of the test. The sum of the values of the attributes, or in the case its just one twice its value, is called the skill of the hero. The higher the skill the better suited the hero is for this task. The hero then chooses dice for the Test. The sum of the dice maximum value should be at least the value of his skill, the rest is called overlap, and one die should be at least half the skill. 
 The player then throws the dice and sums up the values and removes the overlap this value is called luck.
 If the luck is more than the difficulty the test was successful.
@@ -17,10 +21,14 @@ A thief of Hillfolk named Danrnon just arrived to the wall of a castle, since he
 In case of a testroll where at least one die shows a 1, the player has to reroll a D10, if it falls on the 1 he had a hard failure. In the case of a hard failure independent of the luck the test is failed furthermore there should be some nefast consequences. How drastic or funny these consequences are is up to the master. Danrnon tries to jump down the wall, his luck is 11 but that is not enough for he rolled a 1 and rerolls a one on a D10. The master decides that he broke his leg and awayts to see how this hero, suposed to save a princess in another city but who prefered to come here to steal from the king, will deal with a broken leg in the middle age.
 
 ### Long Tests
+[back to main](https://github.com/YannickWidmer/SSE/wiki)
+
 In case an action is more complicated or just takes more time a single test might not suffice to model it approprietly, for this reason the long tests are introduced. A long test is a sequence of tests. The master sets three numbers the chances, the difficulty and the counter. He then decides how he wants to present this to the players. The sequence of tests is for the same action and hence the master sets the attributes once and for all. Also the player choses his dice once for all trys. The player then performs a first test. If it is a success the counter is reduced by one, in any cases one of the chances is used. In case of a hard failure the counter is increased. An appropruate amount of time should then be waited before he can use his next chance, this is the time for other players to act. If the counter goes down to zero before all chances are used the avatar succeeds in his task otherwise he failed. 
 
 Note that the chances can be set to infinity, one should just make sure that the amount of time lost is a punishement big enough.
 ## Talents
+[back to main](https://github.com/YannickWidmer/SSE/wiki)
+
 There are different kinds of talents a hero can have. But before we introduce talents we need the notion of a generic action. A hero climbing up a wall is performing an instance of the generic action climbing. Such a group of actions is called generic action or just action. Such actions should, up to very good reasons, allways be tested with the same attributes. To describe how avatars with the same attribute scores still might be better at performing some actions than others, the talents are introduced
 
 
@@ -42,6 +50,7 @@ Except for the third kind most talents have levels, higher levels give better mo
 
 
 ## Fight
-
+[back to main](https://github.com/YannickWidmer/SSE/wiki)
 
 ## Optional Rules
+[back to main](https://github.com/YannickWidmer/SSE/wiki)
